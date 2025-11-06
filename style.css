@@ -1,0 +1,29 @@
+:root{
+  --bg:#f7fafc;--card:#ffffff;--accent:#0ea5a4;--muted:#64748b;--success:#10b981;--danger:#ef4444;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:var(--bg);color:#0f172a}
+.container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.card{width:100%;max-width:760px;background:var(--card);border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.08);padding:24px}
+.hidden{display:none}
+h1,h2{margin:0 0 8px 0}
+.meta{color:var(--muted);font-size:13px}
+.timer{font-weight:600;margin:8px 0;color:#dc2626}
+form{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+label{display:flex;flex-direction:column;font-size:14px;color:#0f172a}
+input[type="text"]{padding:10px;border-radius:8px;border:1px solid #e6eef2;margin-top:6px}
+.actions{margin-top:12px;display:flex;gap:8px}
+.btn{padding:10px 14px;border-radius:8px;border:0;cursor:pointer;background:var(--accent);color:white}
+.btn.ghost{background:transparent;border:1px solid #e2e8f0;color:inherit}
+.btn.primary{background:var(--accent);color:white}
+.quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.question{font-size:18px;margin:12px 0}
+.options{display:grid;gap:10px}
+.option{border:1px solid #e6eef2;padding:12px;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:12px}
+.option.disabled{cursor:default;opacity:0.95}
+.option.selected{background:rgba(15,23,42,0.04)}
+.controls{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.feedback{font-size:14px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.score{font-size:18px}
+@media (max-width:520px){.card{padding:16px}}

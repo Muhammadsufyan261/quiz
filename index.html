@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTML & CSS Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="startCard">
+      <h1>HTML & CSS Quiz</h1>
+      <p>Please enter your details to start the quiz.</p>
+      <form id="userForm">
+        <label>
+          Name
+          <input type="text" id="nameInput" required placeholder="Your name">
+        </label>
+        <label>
+          Class
+          <input type="text" id="classInput" required placeholder="Your class">
+        </label>
+        <div class="actions">
+          <button type="submit" class="btn">Start Quiz</button>
+        </div>
+      </form>
+      <p class="note">Timer will start as soon as you click <strong>Start Quiz</strong> (10 minutes).</p>
+    </div>
+
+    <div class="card hidden" id="quizCard">
+      <header class="quiz-header">
+        <div>
+          <h2 id="quizTitle">HTML & CSS Quiz</h2>
+          <div class="meta">Question <span id="qIndex">0</span> of <span id="qTotal">0</span></div>
+        </div>
+        <div class="meta">Score: <span id="score">0</span></div>
+      </header>
+
+      <div class="timer" id="timer">Time Left: 10:00</div>
+
+      <main>
+        <div id="questionArea">
+          <div id="questionText" class="question">Question text</div>
+          <div id="options" class="options"></div>
+          <div class="controls">
+            <div class="feedback small" id="feedback"></div>
+            <button id="nextBtn" class="btn primary" disabled>Next</button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <div class="card hidden" id="resultCard">
+      <h2>Quiz Complete</h2>
+      <p class="score">You scored <strong id="finalScore">0</strong> / <span id="finalTotal">0</span></p>
+      <p id="userInfo"></p>
+      <div class="actions">
+        <button id="restartBtn" class="btn">Restart</button>
+      </div>
+      <p class="note">Results saved to Firebase Realtime Database under <code>/results/</code></p>
+    </div>
+
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
